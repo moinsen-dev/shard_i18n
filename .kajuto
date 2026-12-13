@@ -1,0 +1,42 @@
+{
+  "decision" : {
+    "decided_at" : "2026-11-10T06:44:36Z",
+    "reason" : "Decided by you",
+    "retired_before" : false,
+    "review_at" : "2027-02-08T06:44:36Z",
+    "source" : "user",
+    "verdict" : "park"
+  },
+  "git" : {
+    "github_url" : "https:\/\/github.com\/moinsen-dev\/shard_i18n",
+    "has_uncommitted_changes" : false,
+    "is_repo" : true
+  },
+  "project_path" : "\/Users\/udi\/work\/moinsen\/opensource\/shard_i18n",
+  "pumuckl_version" : 1,
+  "report" : {
+    "accent" : "#4CAF50",
+    "ai_note" : "Ein stabiles i18n-Fundament, das Teams zusammenarbeiten lässt – und noch Luft nach oben hat.",
+    "ai_suggestion" : "Erweitere die Sprachunterstützung mit AI-Übersetzungen und verbessere das CLI-Tooling.",
+    "effort_to_complete" : 50,
+    "impact" : 60,
+    "overall_gem_score" : 75,
+    "progress" : 80,
+    "re_entry_action" : "Führe einen Release-Check für v0.4.0 durch und ergänze fehlende Übersetzungen mit dem AI-CLI.",
+    "re_entry_effort" : "~2-3h",
+    "re_entry_why" : "Die letzte Aktivität liegt 3 Monate zurück, aber die Basis ist solide – jetzt die versprochenen AI-Features ausreizen.",
+    "recency" : 30,
+    "resumption_ease" : 85,
+    "vision" : "Runtime-basierte, sharded Internationalisierung ohne Code-Generierung für Flutter"
+  },
+  "retired" : true,
+  "scoring" : {
+    "ai_note" : "Ein stabiles i18n-Fundament, das Teams zusammenarbeiten lässt – und noch Luft nach oben hat.",
+    "ai_suggestion" : "Erweitere die Sprachunterstützung mit AI-Übersetzungen und verbessere das CLI-Tooling.",
+    "effort_to_complete" : 50,
+    "impact" : 60,
+    "overall_gem_score" : 75,
+    "progress" : 80,
+    "recency" : 30
+  }
+}
